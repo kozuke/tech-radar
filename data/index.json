@@ -1,6 +1,28 @@
 {
-  "generated_at": "2026-11-28T03:53:53.919504Z",
+  "generated_at": "2026-11-29T03:02:03.759988Z",
   "items": [
+    {
+      "id": "2026-11-29__daily-digest",
+      "date": "2026-11-29",
+      "title": "Tech Radar Daily Digest - 2026-11-29",
+      "type": "daily_digest",
+      "article_count": 5,
+      "urls": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iot-core-quota-usage-monitoring/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/device-farm-virtual-devices/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-service-distributed-joins",
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal/"
+      ],
+      "tags": [
+        "aws",
+        "cloud"
+      ],
+      "sources": [
+        "rss:aws_whats_new"
+      ],
+      "summary_path": "data/items/2026-11-29__daily-digest.md"
+    },
     {
       "id": "2026-11-28__daily-digest",
       "date": "2026-11-28",
