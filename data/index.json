@@ -1,6 +1,55 @@
 {
-  "generated_at": "2026-11-30T03:25:49.101941Z",
+  "generated_at": "2026-12-01T10:54:10.635709Z",
   "items": [
+    {
+      "id": "2026-12-01__daily-digest",
+      "date": "2026-12-01",
+      "title": "Tech Radar Daily Digest - 2026-12-01",
+      "type": "daily_digest",
+      "article_count": 14,
+      "urls": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes",
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+        "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.15",
+        "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.14",
+        "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.13",
+        "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.12",
+        "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.11",
+        "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+        "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+        "https://docs.devin.ai/release-notes/overview#2026-11-30-bots"
+      ],
+      "tags": [
+        "ai",
+        "anthropic",
+        "api",
+        "aws",
+        "chatgpt",
+        "claude",
+        "claude_code",
+        "cloud",
+        "codex",
+        "codex_cli",
+        "cognition",
+        "devin",
+        "gemini",
+        "google",
+        "openai"
+      ],
+      "sources": [
+        "rss:google_developers",
+        "rss:anthropic_sdk_releases",
+        "scrape:devin_release_notes",
+        "rss:aws_whats_new",
+        "rss:openai_codex_cli_releases",
+        "rss:claude_code_releases"
+      ],
+      "summary_path": "data/items/2026-12-01__daily-digest.md"
+    },
     {
       "id": "2026-11-30__daily-digest",
       "date": "2026-11-30",
