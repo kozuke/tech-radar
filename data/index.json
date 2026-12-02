@@ -1,6 +1,58 @@
 {
-  "generated_at": "2026-12-01T10:54:10.635709Z",
+  "generated_at": "2026-12-02T17:27:05.494548Z",
   "items": [
+    {
+      "id": "2026-12-03__daily-digest",
+      "date": "2026-12-03",
+      "title": "Tech Radar Daily Digest - 2026-12-03",
+      "type": "daily_digest",
+      "article_count": 15,
+      "urls": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+        "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.10",
+        "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.9",
+        "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.8",
+        "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.7",
+        "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.6",
+        "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+        "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
+        "https://docs.devin.ai/release-notes/overview#2026-12-01-sessions-workspace",
+        "https://cli.devin.ai/docs/changelog/stable#2026-12-02-added"
+      ],
+      "tags": [
+        "ai",
+        "anthropic",
+        "api",
+        "aws",
+        "chatgpt",
+        "claude",
+        "claude_code",
+        "cli",
+        "cloud",
+        "codex",
+        "codex_cli",
+        "cognition",
+        "devin",
+        "gemini",
+        "google",
+        "openai"
+      ],
+      "sources": [
+        "rss:anthropic_sdk_releases",
+        "rss:aws_whats_new",
+        "rss:openai_codex_cli_releases",
+        "rss:google_developers",
+        "rss:claude_code_releases",
+        "scrape:devin_cli_changelog",
+        "scrape:devin_release_notes"
+      ],
+      "summary_path": "data/items/2026-12-03__daily-digest.md"
+    },
     {
       "id": "2026-12-01__daily-digest",
       "date": "2026-12-01",
