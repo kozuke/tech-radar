@@ -6,10 +6,9 @@
 
 ## 🔥 注目トピック
 
-**AWS Ops Agentの大幅な機能拡張とAIエージェントの進化**
-AWS Ops Agent（旧称: AWS DevOps Agent）が、ネットワーク、AIワークロード、FinOps、アーキテクチャの各領域で専門的なスキルを大幅に強化しました。特に注目すべきは、AIワークロード運用における3万件以上の実運用ケースに基づくトラブルシューティング機能や、ネットワークの自動推論による接続問題の解決能力です。また、チーム横断的なインシデント対応を可能にする「Constellations」機能や、安全性を担保した上で修正を自動実行する「Directed Mitigation Plans」が導入され、運用自動化のレベルが一段と引き上げられました。
+AWSは、マルチテナントアプリケーションの運用を劇的に簡素化する「Amazon Aurora Data Groups」のプレビューを開始しました。これまで、マルチテナント環境では「テナントごとに専用クラスターを構築してコストが増大する」か、「共有クラスターで運用して柔軟性を犠牲にする」かの二択を迫られてきましたが、Data Groupsはこのジレンマを解消します。各テナントを独立したデータグループとして管理することで、個別の暗号化やバックアップ、さらにはクラスター間での迅速な移行が可能となり、成長に合わせて柔軟にリソースを再配置できるようになります。
 
-一方、GoogleもGemini Enterprise Agent Platformにおいて、エージェントのトークン浪費を検知する「Token Misuse detector」をプレビュー公開しました。これは単純なトークン上限設定ではなく、セッションの振る舞い（無限ループや非効率な再帰的要約など）を分析することで、正当なパワーユーザーを阻害せずに悪用や無駄遣いを特定する高度なアプローチです。両社の動きは、AIエージェントが単なるコード生成ツールから、実運用環境の複雑な課題を自律的に解決する「運用パートナー」へと進化していることを示しています。
+また、AWSは「AI Factories」を通じて、AnthropicのClaudeやOpenAIのモデルを顧客のオンプレミス環境で実行可能にする取り組みを発表しました。これにより、厳格なセキュリティやデータ主権が求められる企業でも、Amazon Bedrockの使い慣れたAPIを活用しながら、機密データを外部に出すことなく高度なAIアプリケーションを構築できるようになります。インフラからモデルまでを統合管理するこのアプローチは、エンタープライズAIの導入ハードルを大きく下げるものと期待されます。
 
 ---
 
@@ -17,49 +16,33 @@ AWS Ops Agent（旧称: AWS DevOps Agent）が、ネットワーク、AIワー�
 
 ### AI/LLM
 
-#### Claude Code / Anthropic
+#### Amazon Bedrock
 
-##### v2.1.336 / v2.1.335
+##### Amazon Bedrock AgentCore harness now supports Amazon Ergo
 
-Claude Codeの最新アップデートでは、Enterprise Admin Console管理下での組織設定の強化や、Amazon Bedrock等の接続におけるベースURL設定のサポートが追加されました。また、ターミナル内でのファイル名クリック機能や、コマンドリストの検索機能、Artifactの履歴管理など、開発効率を向上させるUI/UXの改善が多岐にわたって行われています。
-
-**機能別の概要**
-
-| 機能 | 概要 |
-|------|------|
-| Enterprise管理 | 組織管理下でのフック設定やIDプロバイダー連携、ステータス表示を強化。 |
-| UI/UX改善 | ターミナルでのファイル名クリック、コマンド検索、Artifactの閲覧履歴表示を追加。 |
-| 開発者ツール | `claude mcp add --web`によるリモートMCPサーバーの追加や、Linuxデスクトップ対応を強化。 |
+Amazon BedrockのAgentCoreが、ソフトウェアエンジニアリングやエージェントワーク向けに設計されたオープンウェイトモデル「Amazon Ergo」をサポートしました。開発者は既存のエージェントロジックを変更することなく、設定一つでErgoを呼び出し、コンテキストを維持したまま推論を実行可能です。
 
 **技術ポイント**
 
 | 項目 | 詳細 |
 |------|------|
-| 主要技術 | Claude Code, MCP (Model Context Protocol) |
-| 対応環境 | macOS, Linux, Windows |
-| 関連サービス | Amazon Bedrock, Google Cloud Agent Platform, Microsoft Foundry |
+| 主要技術 | Amazon Bedrock Converse API, AgentCore |
+| 対応モデル | amazon.ergo-1.0 |
+| 対応環境 | US Geo (us-east-1, us-east-2, us-west-2) および Global |
 
 > 🔗 **参考リンク**
-> https://github.com/anthropics/claude-code/releases/tag/v2.1.336
+> https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/
 
 ---
 
-#### Google / Gemini
+#### OpenAI Codex CLI
 
-##### Google AntigravityがEclipse IDEに対応
+##### rust-v0.176.0-alpha.6 他（alpha.2〜6）
 
-Googleの自律型AIエージェント「Antigravity」が、Visual Studio CodeやJetBrains系に続き、Eclipse IDEでも利用可能になりました。これにより、長年エンタープライズJava開発の現場で利用されてきたEclipse環境においても、AIによるコード生成やデバッグ支援、バックグラウンドでのサブエージェント実行が可能となり、既存のワークフローを維持したままAIの恩恵を受けられます。
-
-**技術ポイント**
-
-| 項目 | 詳細 |
-|------|------|
-| 主要技術 | Google Antigravity, Gemini |
-| 対応環境 | Eclipse IDE |
-| 特徴 | ワークスペースのテーマ同期、ネイティブCompareエディタとの統合 |
+OpenAIのCodex CLIに関連するRust実装のアルファ版リリースが連続して公開されました。CLIツールの機能改善やバグ修正が含まれていると推測されますが、詳細は現在確認中です。
 
 > 🔗 **参考リンク**
-> https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/
+> https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.6
 
 ---
 
@@ -67,20 +50,42 @@ Googleの自律型AIエージェント「Antigravity」が、Visual Studio Code�
 
 #### AWS
 
-##### Amazon Aurora MySQL向けデータベースクラスターグループ（プレビュー）
+##### Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)
 
-Amazon Aurora MySQLにおいて、複数のデータベースクラスターをグループとして一元管理できる機能がプレビュー公開されました。これにより、マイナーバージョンのアップグレードやバックアップ、スケーリングといった運用タスクをグループ単位で調整可能になり、データパーティショニングを行うアプリケーション向けには、クエリを適切なクラスターへ自動ルーティングするサーバーレス層も提供されます。
+Amazon Aurora PostgreSQLにおいて、共有クラスター内でテナントごとの独立した管理を可能にする「Data Groups」がプレビュー公開されました。テナント単位での暗号化、バックアップ、クラスター間の移行が可能になり、マルチテナント運用の柔軟性とコスト効率が大幅に向上します。
 
 **技術ポイント**
 
 | 項目 | 詳細 |
 |------|------|
-| 主要技術 | Amazon Aurora MySQL |
-| 特徴 | サーバーレスルーティング層によるクエリ振り分け、一括運用管理 |
-| 対応環境 | Aurora MySQL 8.4 (一部リージョン) |
+| 主要技術 | Amazon Aurora PostgreSQL |
+| 特徴・性能 | テナント単位の独立管理、クラスター間移行の高速化 |
+| 対応環境 | Aurora PostgreSQL 19 beta 4 (US East Ohio) |
 
 > 🔗 **参考リンク**
-> https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/
+> https://aws.amazon.com/about-aws/about-aws/whats-new/2026/12/amazon-aurora-data-groups/
+
+##### Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)
+
+Aurora PostgreSQLのデータをAmazon S3 Tables（Apache Iceberg形式）へ自動的にレプリケートする機能がプレビュー公開されました。パイプライン構築不要で、AIエージェントやAthena等から最新の運用データを分析可能になります。
+
+**技術ポイント**
+
+| 項目 | 詳細 |
+|------|------|
+| 主要技術 | Amazon S3 Tables, Apache Iceberg |
+| 特徴・性能 | 変更データの自動同期、カラムレベルのフィルタリング |
+| 対応環境 | Aurora PostgreSQL 16.4+, 17.4+, 18.3+ |
+
+> 🔗 **参考リンク**
+> https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/
+
+##### Amazon SES introduces Global Shared Delivery
+
+Amazon SESにおいて、AWSリージョンを跨いで共有IPアドレスのレピュテーションを活用する「Global Shared Delivery」が導入されました。送信元のリージョンに関わらず、SESが最適な共有IPを選択することで、メールの到達率（インボックス配置率）が向上します。
+
+> 🔗 **参考リンク**
+> https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/
 
 ---
 
@@ -88,12 +93,19 @@ Amazon Aurora MySQLにおいて、複数のデータベースクラスターを�
 
 #### Google Workspace
 
-##### Google Meetの「Capturing」バッジ統合
+##### Pre-launch admin controls to manage room controls on Google Meet hardware
 
-Google Meetにおいて、録画、文字起こし、メモ作成などの機能が同時に有効な場合、個別に表示されていたバッジが「Capturing」という単一のバッジに統合されました。これにより、会議参加者は現在何が記録されているかを一目で把握できるようになり、Meeting activityトレイから詳細なアクティビティを確認することが可能です。
+Google Meetハードウェアの会議室制御を、参加者のPC（Companion mode）から直接行える機能が2027年1月に展開されます。管理者は本日より、デバイスごとの設定や一括更新が可能になり、セキュリティや運用ポリシーに応じた制御が可能です。
 
 > 🔗 **参考リンク**
-> http://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html
+> http://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html
+
+##### Catch up on missed meetings with video recaps in Google Meet
+
+Google Meetの録画と「Take notes for me」機能を利用して、会議の要点をまとめた短いビデオ要約を自動生成する機能が提供開始されました。Google Vidsを活用し、AIがナレーション付きで会議のハイライトを振り返ることで、長時間録画を見直す手間を削減します。
+
+> 🔗 **参考リンク**
+> http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html
 
 ---
 
@@ -101,9 +113,9 @@ Google Meetにおいて、録画、文字起こし、メモ作成などの機能
 
 | アクション | 対象者 | 優先度 |
 |------------|--------|--------|
-| AWS Ops Agentの最新機能を検証し、インシデント対応フローに組み込む | SRE/DevOpsチーム | 🔴 高 |
-| Claude Code v2.1.336へアップデートし、新UI機能を試す | 開発者 | 🟡 中 |
-| Eclipse環境でのAntigravity導入を検討する | Java開発チーム | 🟢 低 |
+| AuroraのData Groupsプレビューを検証し、マルチテナント構成の最適化を検討する | DB管理者 | 🟡 中 |
+| Google Meetの「Remote room control」設定を2027年1月までに確認・調整する | IT管理者 | 🔴 高 |
+| AuroraとS3 Tablesの連携を試し、データ分析基盤の簡素化を検討する | データエンジニア | 🟡 中 |
 
 ---
 
@@ -111,14 +123,14 @@ Google Meetにおいて、録画、文字起こし、メモ作成などの機能
 
 | タイトル | カテゴリ | ソース | URL |
 |---------|----------|--------|-----|
-| AWS Cloud WAN now supports Policy Dry Run | クラウド | aws_whats_new | https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/ |
-| AWS Ops Agent adds constellations... | クラウド | aws_whats_new | https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/ |
-| Announcing database cluster groups... | クラウド | aws_whats_new | https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/ |
-| AWS Ops Agent adds expertise... | クラウド | aws_whats_new | https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-domain-expertise/ |
-| v2.1.336 (Claude Code) | AI/LLM | claude_code | https://github.com/anthropics/claude-code/releases/tag/v2.1.336 |
-| Catch token misuse with Agent Anomaly Detection | AI/LLM | google_dev | https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/ |
-| Bringing Google Antigravity to Your Eclipse IDE! | AI/LLM | google_dev | https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/ |
-| Clearer, consolidated in-meeting badges... | Workspace | google_ws | http://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html |
+| Announcing data groups... | クラウド | AWS | [link](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/) |
+| Aurora PostgreSQL now supports... | クラウド | AWS | [link](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/) |
+| AWS AI Factories... | クラウド | AWS | [link](https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/) |
+| Amazon SES introduces... | クラウド | AWS | [link](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/) |
+| Amazon Bedrock AgentCore... | AI/LLM | AWS | [link](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/) |
+| rust-v0.176.0-alpha.6 | AI/LLM | OpenAI | [link](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.6) |
+| Pre-launch admin controls... | Workspace | Google | [link](http://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html) |
+| Catch up on missed meetings... | Workspace | Google | [link](http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html) |
 
 ---
 
@@ -127,13 +139,13 @@ Google Meetにおいて、録画、文字起こし、メモ作成などの機能
 <!-- SLACK_SUMMARY_START -->
 🚀 **今日の注目ポイント**
 
-AWS Ops Agentが運用自動化機能を大幅強化し、GoogleはGeminiエージェントのトークン浪費検知機能を発表しました。
+AWSがAuroraのマルチテナント管理を簡素化する「Data Groups」と、オンプレミスでAIモデルを実行する「AI Factories」を発表しました。
 
 📌 **ピックアップ**
-• AWS Ops Agent: ネットワーク・AI運用・FinOpsの専門スキルとインシデント対応機能を追加
-• Claude Code: v2.1.336リリース、UI/UXとEnterprise管理機能を改善
-• Google Antigravity: Eclipse IDEに対応し、Java開発環境でもAIエージェントが利用可能に
-• Aurora MySQL: 複数クラスターの一括管理とルーティングを行う「クラスターグループ」がプレビュー
+• Aurora PostgreSQLがS3 Tables (Iceberg) との自動連携に対応
+• Amazon SESがリージョンを跨ぐ共有IP活用でメール到達率を改善
+• Google Meetが会議の要点をまとめた「ビデオ要約」機能をリリース
+• Google MeetハードウェアのPC制御機能が2027年1月より標準化
 
 👉 詳細はサイトでチェック！
 <!-- SLACK_SUMMARY_END -->
