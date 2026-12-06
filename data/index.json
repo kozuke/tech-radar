@@ -1,6 +1,49 @@
 {
-  "generated_at": "2026-12-05T03:38:44.131695Z",
+  "generated_at": "2026-12-06T03:14:48.394121Z",
   "items": [
+    {
+      "id": "2026-12-06__daily-digest",
+      "date": "2026-12-06",
+      "title": "Tech Radar Daily Digest - 2026-12-06",
+      "type": "daily_digest",
+      "article_count": 13,
+      "urls": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+        "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23",
+        "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22",
+        "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
+        "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20",
+        "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19",
+        "http://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html",
+        "http://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html",
+        "https://docs.devin.ai/release-notes/overview#2026-12-04-sessions-workspace"
+      ],
+      "tags": [
+        "ai",
+        "aws",
+        "chatgpt",
+        "cloud",
+        "codex",
+        "codex_cli",
+        "cognition",
+        "devin",
+        "google",
+        "notebooklm",
+        "openai",
+        "workspace"
+      ],
+      "sources": [
+        "rss:aws_whats_new",
+        "rss:openai_codex_cli_releases",
+        "scrape:devin_release_notes",
+        "rss:google_workspace_updates"
+      ],
+      "summary_path": "data/items/2026-12-06__daily-digest.md"
+    },
     {
       "id": "2026-12-05__daily-digest",
       "date": "2026-12-05",
