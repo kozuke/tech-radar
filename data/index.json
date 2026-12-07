@@ -1,6 +1,47 @@
 {
-  "generated_at": "2026-12-06T03:14:48.394121Z",
+  "generated_at": "2026-12-07T03:29:51.226765Z",
   "items": [
+    {
+      "id": "2026-12-07__daily-digest",
+      "date": "2026-12-07",
+      "title": "Tech Radar Daily Digest - 2026-12-07",
+      "type": "daily_digest",
+      "article_count": 12,
+      "urls": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+        "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
+        "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.29",
+        "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
+        "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27",
+        "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
+        "https://docs.devin.ai/release-notes/overview#2026-12-03-sessions-workspace",
+        "https://cursor.com/changelog#2026-12-07-cloud-agents-are-now-built-for-multiplayer-teamwork-and-steering-by-default-ment"
+      ],
+      "tags": [
+        "ai",
+        "aws",
+        "chatgpt",
+        "cloud",
+        "codex",
+        "codex_cli",
+        "cognition",
+        "cursor",
+        "devin",
+        "editor",
+        "openai"
+      ],
+      "sources": [
+        "scrape:cursor_changelog",
+        "scrape:devin_release_notes",
+        "rss:openai_codex_cli_releases",
+        "rss:aws_whats_new"
+      ],
+      "summary_path": "data/items/2026-12-07__daily-digest.md"
+    },
     {
       "id": "2026-12-06__daily-digest",
       "date": "2026-12-06",
