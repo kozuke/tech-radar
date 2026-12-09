@@ -1,6 +1,58 @@
 {
-  "generated_at": "2026-12-08T07:41:21.428608Z",
+  "generated_at": "2026-12-09T06:44:15.525772Z",
   "items": [
+    {
+      "id": "2026-12-09__daily-digest",
+      "date": "2026-12-09",
+      "title": "Tech Radar Daily Digest - 2026-12-09",
+      "type": "daily_digest",
+      "article_count": 19,
+      "urls": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+        "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
+        "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
+        "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+        "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44",
+        "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43",
+        "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+        "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+        "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+        "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+        "http://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html",
+        "http://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+        "http://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html",
+        "http://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html"
+      ],
+      "tags": [
+        "ai",
+        "anthropic",
+        "aws",
+        "chatgpt",
+        "claude",
+        "claude_code",
+        "cloud",
+        "codex",
+        "codex_cli",
+        "gemini",
+        "google",
+        "notebooklm",
+        "openai",
+        "workspace"
+      ],
+      "sources": [
+        "rss:claude_code_releases",
+        "rss:google_workspace_updates",
+        "rss:aws_whats_new",
+        "rss:google_developers",
+        "rss:openai_codex_cli_releases"
+      ],
+      "summary_path": "data/items/2026-12-09__daily-digest.md"
+    },
     {
       "id": "2026-12-08__daily-digest",
       "date": "2026-12-08",
