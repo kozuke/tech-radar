@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-12__daily-digest",
+  "date": "2026-12-12",
+  "title": "Tech Radar Daily Digest - 2026-12-12",
+  "type": "daily_digest",
+  "article_count": 14,
+  "urls": [
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+    "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+    "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
+    "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1",
+    "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+    "http://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html",
+    "http://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html",
+    "http://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html",
+    "http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+  ],
+  "tags": [
+    "ai",
+    "anthropic",
+    "aws",
+    "chatgpt",
+    "claude",
+    "claude_code",
+    "cloud",
+    "codex",
+    "codex_cli",
+    "google",
+    "notebooklm",
+    "openai",
+    "workspace"
+  ],
+  "sources": [
+    "rss:google_workspace_updates",
+    "rss:claude_code_releases",
+    "rss:openai_codex_cli_releases",
+    "rss:aws_whats_new"
+  ],
+  "created_at": "2026-12-12T11:51:23.924883Z"
+}
