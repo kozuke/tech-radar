@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-13__daily-digest",
+  "date": "2026-12-13",
+  "title": "Tech Radar Daily Digest - 2026-12-13",
+  "type": "daily_digest",
+  "article_count": 9,
+  "urls": [
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+    "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+    "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+    "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+    "http://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html"
+  ],
+  "tags": [
+    "ai",
+    "aws",
+    "chatgpt",
+    "cloud",
+    "codex",
+    "codex_cli",
+    "google",
+    "notebooklm",
+    "openai",
+    "workspace"
+  ],
+  "sources": [
+    "rss:google_workspace_updates",
+    "rss:openai_codex_cli_releases",
+    "rss:aws_whats_new"
+  ],
+  "created_at": "2026-12-13T09:39:36.094194Z"
+}
