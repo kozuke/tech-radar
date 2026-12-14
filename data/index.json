@@ -1,6 +1,28 @@
 {
-  "generated_at": "2026-12-13T09:39:36.095315Z",
+  "generated_at": "2026-12-14T09:58:55.378676Z",
   "items": [
+    {
+      "id": "2026-12-14__daily-digest",
+      "date": "2026-12-14",
+      "title": "Tech Radar Daily Digest - 2026-12-14",
+      "type": "daily_digest",
+      "article_count": 5,
+      "urls": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-g7-g7e-instances/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/"
+      ],
+      "tags": [
+        "aws",
+        "cloud"
+      ],
+      "sources": [
+        "rss:aws_whats_new"
+      ],
+      "summary_path": "data/items/2026-12-14__daily-digest.md"
+    },
     {
       "id": "2026-12-13__daily-digest",
       "date": "2026-12-13",
