@@ -6,11 +6,11 @@
 
 ## 🔥 注目トピック
 
-**AIエージェントの相互運用性と信頼性を高める「AI Catalog」と「ARD」の連携**
-Google Cloud AI、SAP、AWS、Microsoft、GitHubなどの主要プラットフォームが、AIエージェント間の発見と連携を標準化する「AI Catalog」および「Agentic Resource Discovery (ARD)」の仕様で足並みを揃えました。これまで各社で分断されていたMCPサーバーやエージェントのスキル、リソースの発見を、暗号化された信頼に基づいた共通のカタログシステムで統合します。これにより、企業はハードコードされた設定や未検証のコミュニティリストに依存することなく、安全かつスケーラブルにエージェントを連携させることが可能となり、SAP Agent Gatewayなどの商用環境での実用化が加速します。
+**Google AI Studioが開発者向け機能を大幅強化**
+Google AI Studioにおいて、プロンプトからプロダクション環境への移行を加速させる3つの主要アップデートが発表されました。特に注目すべきは、Cloud Runへの無料公開枠が最大10アプリまで拡大された点です。これにより、開発者はコストを気にせず複数の実験やデモを並行して運用可能になります。さらに、Firestoreのデータベースビューアが統合され、アプリのデータを直接編集・管理できるようになったほか、公開済みアプリのトラフィックやエラー率を分析するダッシュボードも追加されました。これらの機能統合により、AIアプリの構築から運用、分析までを単一のワークスペースで完結できる環境が整いました。
 
-**AWS Transit Gatewayにおけるポリシーベースルーティング（PBR）の一般提供開始**
-AWS Transit Gatewayがポリシーベースルーティング（PBR）をサポートし、ネットワーク管理者は宛先IPだけでなく、送信元IP、ポート、プロトコルに基づいたトラフィック制御が可能になりました。これにより、従来は複雑なマルチVPC構成が必要だったトラフィックのステアリングやワークロードの分離が、追加のインフラなしで実現できます。特に、AWS Network Firewallによる検査や、本番・開発環境のルーティング分離が容易になり、ネットワークの運用負荷と複雑性が大幅に軽減されます。
+**OpenAI Codex CLI (v0.178.0) の大型アップデート**
+OpenAIのCLIツール「Codex」がv0.178.0へメジャーアップデートされました。デフォルトモデルが「GPT-6.3 Astra」に変更されたほか、目標達成のための「/goal」コマンドや、バックグラウンドでの永続化モードなど、AIエージェントとしての自律性を高める機能が多数追加されています。また、利用料金の可視化や警告機能も強化されており、開発者がより安全かつ効率的にAIを活用できる環境が提供されています。
 
 ---
 
@@ -18,49 +18,41 @@ AWS Transit Gatewayがポリシーベースルーティング（PBR）をサポ�
 
 ### AI/LLM
 
-#### Claude Code / Anthropic SDK
+#### Claude Code
 
-##### Claude Code v2.1.347 および Anthropic SDK v2.21.0 リリース
+##### v2.1.348 リリース
 
-Claude Codeでは、過去のプルリクエストに対するコードレビュー機能の強化や、MCPサーバーのスキル統合、macOS/Linuxでの危険なコマンド実行防止機能などが追加されました。同時にリリースされたPython SDK v2.21.0では、プラグインやマーケットプレイスの正式サポート、Admin APIキーの管理機能、OpenTelemetryへの拒否カテゴリ追加など、エンタープライズ利用を想定した広範なAPIアップデートが行われています。
-
-**機能別の概要**
-
-| 機能 | 概要 |
-|------|------|
-| Claude Code 評価ビルダー | 過去のPRに対するコードレビューをテストし、改善を検証可能に。 |
-| MCPスキル統合 | BedrockやVertex等でMCPサーバーのスキルを直接利用可能に。 |
-| Admin APIキー管理 | APIキーのリスト化、タイプ別フィルタリング、更新・削除が可能に。 |
+Claude Codeの最新版では、ユーザープロンプトに画像やドキュメントの添付が可能になり、マルチモーダルな操作性が向上しました。また、設定ファイルの破損時に自動復旧する機能や、Windows環境での誤操作防止機能など、開発者の生産性と安全性を高める修正が多く含まれています。
 
 **技術ポイント**
 
 | 項目 | 詳細 |
 |------|------|
-| 主要技術 | Claude Code, MCP (Model Context Protocol), OpenTelemetry |
-| 特徴・性能 | 危険なコマンドの実行拒否、SDKの型定義の整理とBetaプレフィックスの削除 |
-| 対応環境 | macOS, Linux, WSL, Python SDK |
+| 主要技術 | Claude Code CLI |
+| 特徴・性能 | マルチモーダル入力対応、設定自動復旧、安全性の向上 |
+| 対応環境 | macOS, Linux, Windows |
 
 > 🔗 **参考リンク**
-> [Claude Code v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347)
-> [Anthropic SDK v2.21.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0)
+> https://github.com/anthropics/claude-code/releases/tag/v2.1.348
 
 ---
 
-#### Google Gemini / 開発ツール
+#### OpenAI Codex
 
-##### エージェントのドメイン特化型評価指標のチューニング
+##### v0.178.0 リリース
 
-Googleは、AIエージェントの評価において「ドメイン特化型の指標」を構築するためのガイドラインを発表しました。組み込みのAutoRaterによる自動評価に加え、Pythonによるルールベースの評価や、ヒューマンラベルによるキャリブレーションを組み合わせることで、エージェントの失敗パターンを正確に検出し、継続的な改善ループを構築する手法を推奨しています。
+Codex CLIの最新版では、GPT-6.3 Astraへのモデル刷新に加え、Cloudチャットでのエージェント連携や、利用状況のモニタリング機能が強化されました。特に、支出制限の警告や、実行時の詳細なログ出力により、商用利用における運用管理が大幅に改善されています。
 
 **技術ポイント**
 
 | 項目 | 詳細 |
 |------|------|
-| 主要技術 | Gemini Evaluation Service, AutoRater, Python |
-| 特徴・性能 | 評価指標の再利用と、失敗モードの重み付けによる精度の向上 |
+| 主要技術 | Rust, OpenAI API |
+| 特徴・性能 | GPT-6.3 Astra対応、/goalコマンド、支出モニタリング |
+| 対応環境 | CLI (macOS/Linux/Windows) |
 
 > 🔗 **参考リンク**
-> [Tuning evaluation metrics to your agent's domain](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/)
+> https://github.com/openai/codex/releases/tag/rust-v0.178.0
 
 ---
 
@@ -68,19 +60,19 @@ Googleは、AIエージェントの評価において「ドメイン特化型の
 
 #### AWS
 
-##### Amazon Managed Service for Apache Flink のダウンタイム削減
+##### AWS HealthOmicsがS3の「Requester Pays」バケットに対応
 
-Apache Flink 2.2以降を実行するアプリケーションにおいて、更新・メンテナンス・スケーリング時のダウンタイムが70%削減されました。ブルー/グリーンデプロイメントの採用により、新しいインフラ上でジョブを準備し、状態を安全に引き継ぐことで、処理の継続性と正確性を維持します。
-
-**技術ポイント**
-
-| 項目 | 詳細 |
-|------|------|
-| 主要技術 | Apache Flink 2.2, ブルー/グリーンデプロイメント |
-| 特徴・性能 | ダウンタイム70%削減、Exactly-onceセマンティクスの維持 |
+AWS HealthOmicsで、S3の「Requester Pays（リクエスタ支払い）」設定が有効なバケットから直接データを読み込めるようになりました。これにより、共有ゲノムデータセットを自社バケットにコピーする手間とコストが削減され、解析ワークフローの効率が向上します。
 
 > 🔗 **参考リンク**
-> [Amazon Managed Service for Apache Flink reduces downtime](https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/)
+> https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/
+
+##### AWS Private CAが同期発行と高レートリクエストに対応
+
+AWS Private CAにおいて、API呼び出し1回で証明書とチェーンを取得できる同期発行機能が追加されました。これにより、ポーリング処理が不要となり、負荷の高い環境下でも証明書発行の遅延を抑えることが可能になります。
+
+> 🔗 **参考リンク**
+> https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/
 
 ---
 
@@ -88,20 +80,12 @@ Apache Flink 2.2以降を実行するアプリケーションにおいて、更�
 
 #### Google Workspace
 
-##### Workspace Studioのフロー制御強化とMeetの利便性向上
+##### Gmail iOSアプリで1:1のGoogle Meet通話が可能に
 
-Google Workspace Studioにおいて、ステップごとの承認フロー、Gmailラベルによるトリガー、Webhookへのカスタムヘッダー追加が可能になりました。また、Google Meetではダークモードの対応や、会議のゲストへのチャット・メール送信機能、カレンダーの別タイムゾーン表示機能が追加され、生産性と柔軟性が向上しています。
-
-**機能別の概要**
-
-| 機能 | 概要 |
-|------|------|
-| Per-step承認 | フローの各ステップで手動承認を必須化し、高リスクな操作を制御。 |
-| Webhookカスタムヘッダー | 認証ヘッダー等の追加により、外部APIとのセキュアな連携を実現。 |
-| Meetダークモード | ブラウザ設定に依存しないテーマのカスタマイズが可能に。 |
+Google Workspaceユーザー向けに、GmailのMeetタブから直接1:1の通話を開始・応答できる機能がiOS版で提供開始されました。今後はAndroidおよびWeb版にも順次展開される予定で、連絡先検索や通話履歴の管理もアプリ内で完結します。
 
 > 🔗 **参考リンク**
-> [Workspace Studio Updates](http://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html)
+> http://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html
 
 ---
 
@@ -109,9 +93,9 @@ Google Workspace Studioにおいて、ステップごとの承認フロー、Gma
 
 | アクション | 対象者 | 優先度 |
 |------------|--------|--------|
-| Claude CodeのアップデートとMCPスキルの設定確認 | 開発者 | 🔴 高 |
-| AWS Transit GatewayのPBR設定によるネットワーク分離の検討 | ネットワーク管理者 | 🟡 中 |
-| Workspace Studioフローへの承認ステップ追加によるリスク管理 | 業務自動化担当者 | 🟡 中 |
+| Claude Codeをv2.1.348にアップデートする | Claude Code利用者 | 🟡 中 |
+| Google AI Studioで公開アプリの分析ダッシュボードを確認する | AIアプリ開発者 | 🟡 中 |
+| AWS Private CAの同期発行APIへの移行を検討する | インフラエンジニア | 🟢 低 |
 
 ---
 
@@ -119,19 +103,13 @@ Google Workspace Studioにおいて、ステップごとの承認フロー、Gma
 
 | タイトル | カテゴリ | ソース | URL |
 |---------|----------|--------|-----|
-| Amazon Managed Service for Apache Flink... | クラウド | aws_whats_new | [URL](https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/) |
-| Amazon Cognito launches version 10... | クラウド | aws_whats_new | [URL](https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/) |
-| AWS announces general availability of PBR... | クラウド | aws_whats_new | [URL](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/) |
-| AWS Network Firewall now detects AOFs | セキュリティ | aws_whats_new | [URL](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks) |
-| Amazon DynamoDB global tables... | データベース | aws_whats_new | [URL](https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/) |
-| v2.1.347 (Claude Code) | AI/LLM | claude_code_releases | [URL](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) |
-| Tuning evaluation metrics to your agent's domain | AI/LLM | google_developers | [URL](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/) |
-| Discovery with trust: Connecting agentic web | AI/LLM | google_developers | [URL](https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/) |
-| Workspace Studio flow updates | Workspace | google_workspace_updates | [URL](http://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html) |
-| Meet homepage updates | Workspace | google_workspace_updates | [URL](http://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html) |
-| Google Calendar time zone view | Workspace | google_workspace_updates | [URL](http://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html) |
-| v2.21.0 (Anthropic SDK) | AI/LLM | anthropic_sdk_releases | [URL](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0) |
-| Sessions & Workspace (Devin) | AI/LLM | devin_release_notes | [URL](https://docs.devin.ai/release-notes/overview#2026-12-14-sessions-workspace) |
+| AWS HealthOmics private workflows... | クラウド | AWS | [link](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/) |
+| AWS Private CA now supports... | クラウド | AWS | [link](https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/) |
+| Amazon Connect Customer APIs... | クラウド | AWS | [link](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/) |
+| v2.1.348 | AI/LLM | Claude Code | [link](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) |
+| 0.178.0 | AI/LLM | OpenAI Codex | [link](https://github.com/openai/codex/releases/tag/rust-v0.178.0) |
+| Google AI Studio: Publish more... | AI/LLM | Google | [link](https://developers.googleblog.com/publish-more-apps-google-ai-studio/) |
+| Make and receive 1:1 calls... | Workspace | Google | [link](http://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html) |
 
 ---
 
@@ -139,12 +117,13 @@ Google Workspace Studioにおいて、ステップごとの承認フロー、Gma
 
 <!-- SLACK_SUMMARY_START -->
 🚀 **今日の注目ポイント**
-AIエージェントの相互運用性を高める「AI Catalog/ARD」の標準化と、AWS Transit Gatewayのポリシーベースルーティング（PBR）が一般提供開始。
+
+Google AI Studioがアプリ公開枠を10個に拡大し、Firestore統合や分析機能を実装。
 
 📌 **ピックアップ**
-• Claude Code v2.1.347: MCPスキル統合やAdmin API管理機能が強化。
-• AWS Flink: アプリ更新時のダウンタイムを70%削減。
-• Google Workspace: Studioフローの承認機能やMeetのダークモード対応など利便性向上。
+• Claude Code v2.1.348：画像添付や設定自動復旧に対応
+• OpenAI Codex v0.178.0：GPT-6.3 Astra対応とエージェント機能強化
+• AWS HealthOmics：S3 Requester Pays対応でデータ連携を効率化
 
 👉 詳細はサイトでチェック！
 <!-- SLACK_SUMMARY_END -->

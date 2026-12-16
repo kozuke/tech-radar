@@ -3,32 +3,25 @@
   "date": "2026-12-16",
   "title": "Tech Radar Daily Digest - 2026-12-16",
   "type": "daily_digest",
-  "article_count": 19,
+  "article_count": 13,
   "urls": [
-    "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
-    "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
-    "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
-    "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
-    "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-    "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
-    "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
-    "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1",
-    "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2",
-    "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
-    "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
-    "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
-    "http://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html",
-    "http://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html",
-    "http://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html",
-    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
-    "https://docs.devin.ai/release-notes/overview#2026-12-14-sessions-workspace",
-    "https://docs.devin.ai/release-notes/overview#2026-12-11-sessions-workspace"
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
+    "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5",
+    "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+    "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
+    "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2",
+    "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+    "http://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html"
   ],
   "tags": [
     "ai",
     "anthropic",
-    "api",
     "aws",
     "chatgpt",
     "claude",
@@ -36,8 +29,6 @@
     "cloud",
     "codex",
     "codex_cli",
-    "cognition",
-    "devin",
     "gemini",
     "google",
     "notebooklm",
@@ -45,13 +36,11 @@
     "workspace"
   ],
   "sources": [
-    "scrape:devin_release_notes",
-    "rss:openai_codex_cli_releases",
+    "rss:claude_code_releases",
     "rss:google_developers",
-    "rss:anthropic_sdk_releases",
-    "rss:google_workspace_updates",
+    "rss:openai_codex_cli_releases",
     "rss:aws_whats_new",
-    "rss:claude_code_releases"
+    "rss:google_workspace_updates"
   ],
-  "created_at": "2026-12-15T16:01:15.505538Z"
+  "created_at": "2026-12-16T09:50:43.927205Z"
 }
