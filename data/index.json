@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-20T00:56:12.595556Z",
+  "generated_at": "2026-12-21T01:16:01.849954Z",
   "items": [
+    {
+      "id": "2026-12-21__daily-digest",
+      "date": "2026-12-21",
+      "title": "Tech Radar Daily Digest - 2026-12-21",
+      "type": "daily_digest",
+      "article_count": 9,
+      "urls": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+        "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
+        "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12",
+        "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.11",
+        "https://cli.devin.ai/docs/changelog/stable#2026-12-20-fixed"
+      ],
+      "tags": [
+        "ai",
+        "aws",
+        "chatgpt",
+        "cli",
+        "cloud",
+        "codex",
+        "codex_cli",
+        "cognition",
+        "devin",
+        "openai"
+      ],
+      "sources": [
+        "scrape:devin_cli_changelog",
+        "rss:openai_codex_cli_releases",
+        "rss:aws_whats_new"
+      ],
+      "summary_path": "data/items/2026-12-21__daily-digest.md"
+    },
     {
       "id": "2026-12-20__daily-digest",
       "date": "2026-12-20",
