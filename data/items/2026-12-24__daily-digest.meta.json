@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-24__daily-digest",
+  "date": "2026-12-24",
+  "title": "Tech Radar Daily Digest - 2026-12-24",
+  "type": "daily_digest",
+  "article_count": 12,
+  "urls": [
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+    "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15",
+    "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
+    "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13",
+    "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12",
+    "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.11",
+    "https://docs.devin.ai/release-notes/overview#2026-12-22-sessions-workspace"
+  ],
+  "tags": [
+    "ai",
+    "anthropic",
+    "aws",
+    "chatgpt",
+    "claude",
+    "claude_code",
+    "cloud",
+    "codex",
+    "codex_cli",
+    "cognition",
+    "devin",
+    "openai"
+  ],
+  "sources": [
+    "rss:aws_whats_new",
+    "scrape:devin_release_notes",
+    "rss:openai_codex_cli_releases",
+    "rss:claude_code_releases"
+  ],
+  "created_at": "2026-12-24T02:37:14.623675Z"
+}
