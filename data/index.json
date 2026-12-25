@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-24T02:37:14.626252Z",
+  "generated_at": "2026-12-25T02:34:10.827834Z",
   "items": [
+    {
+      "id": "2026-12-25__daily-digest",
+      "date": "2026-12-25",
+      "title": "Tech Radar Daily Digest - 2026-12-25",
+      "type": "daily_digest",
+      "article_count": 11,
+      "urls": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+        "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
+        "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20",
+        "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
+        "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
+        "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17"
+      ],
+      "tags": [
+        "ai",
+        "anthropic",
+        "aws",
+        "chatgpt",
+        "claude",
+        "claude_code",
+        "cloud",
+        "codex",
+        "codex_cli",
+        "openai"
+      ],
+      "sources": [
+        "rss:aws_whats_new",
+        "rss:claude_code_releases",
+        "rss:openai_codex_cli_releases"
+      ],
+      "summary_path": "data/items/2026-12-25__daily-digest.md"
+    },
     {
       "id": "2026-12-24__daily-digest",
       "date": "2026-12-24",
