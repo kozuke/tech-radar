@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-26__daily-digest",
+  "date": "2026-12-26",
+  "title": "Tech Radar Daily Digest - 2026-12-26",
+  "type": "daily_digest",
+  "article_count": 8,
+  "urls": [
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris/",
+    "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+    "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.16",
+    "https://cli.devin.ai/docs/changelog/stable#2026-12-25-merry-christmas"
+  ],
+  "tags": [
+    "ai",
+    "aws",
+    "chatgpt",
+    "cli",
+    "cloud",
+    "codex",
+    "codex_cli",
+    "cognition",
+    "devin",
+    "openai"
+  ],
+  "sources": [
+    "scrape:devin_cli_changelog",
+    "rss:openai_codex_cli_releases",
+    "rss:aws_whats_new"
+  ],
+  "created_at": "2026-12-26T02:19:51.421845Z"
+}
